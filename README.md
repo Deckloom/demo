@@ -1,8 +1,10 @@
 # Deckloom · Same chapters. Different audience. New talk.
 
-Open **index.html**. The Library has two ways through the same tutorial.
+[Try the interactive demo](https://deckloom.github.io/demo/) · [Open Deckloom](https://deckloom.github.io/Deckloom/)
 
-- **Deckloom tour** starts with plain Markdown and walks through all 65 slides.
+For offline use, open **index.html**. The Library has two ways through the same tutorial.
+
+- **Deckloom tour** starts with plain Markdown and walks through all 66 slides.
 - **Deckloom features** starts with **Reorder chapters** and covers 45 slides.
 
 ![The two tutorials in the Library](preview.jpg)
