@@ -202,4 +202,9 @@ Note: The file stays on disk. Right-click a hidden chapter and choose Restore to
 .card.syntax-pair.dense pre code{font-size:min(3.3cqw,2.15cqh)}
 .card.syntax-pair blockquote p{font-size:5cqw}
 }
+
+.card.chapter-name .chapter-label{font:600 .58em Arial;text-transform:uppercase;letter-spacing:.1em;color:#487362}
+.card.chapter-name blockquote strong{display:block;border-radius:.5em;background:#dceddb;color:#18392f;padding:.65em;font-size:.81em}
+.card.chapter-name blockquote h1{background:#f5f8ee;text-align:center;padding:.5em;border-radius:.3em}
+.card.chapter-name .content>pre:before{content:"MARKDOWN  /  01-intro.md";text-transform:none}
 </style>

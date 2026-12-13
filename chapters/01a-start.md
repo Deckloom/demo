@@ -95,6 +95,33 @@ Add another **.md** file at the top level for a second chapter. Keep images and 
 Note: Add 0.2 Demo.md beside 0.1 Intro.md in My first presentation. Media folders are optional. Link to files using relative paths such as images/photo.avif and videos/clip.webm.
 
 
+<!-- .slide: class="syntax-pair chapter-name" -->
+
+## Name your chapter
+
+```
+---
+name: Getting started
+---
+
+# Welcome
+```
+
+<!-- .element: class="fragment" -->
+
+> <span class="chapter-label">Sidebar</span>
+> 
+> **▾　01　Getting started**
+> 
+> <span class="chapter-label">First slide</span>
+> 
+> # Welcome
+
+Press **Space**. Put the name between two lines of dashes at the very top of the file.
+
+Note: Put the name between two lines of dashes at the very top of the file. Compare the source with the preview.
+
+
 <!-- .slide: class="syntax-pair media-pair" -->
 
 ## Images and videos
