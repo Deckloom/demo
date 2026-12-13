@@ -6622,7 +6622,10 @@ if(demo.length){
   loadDesigns(lib);
   if(lib.designs)showTalk(lib,lib.lists.keys().next().value,false);
   else collection=lib;
-  if(typeof embeddedTalkIndex!=='undefined' && lib.lists.size>1)openLibrary(lib);
+  if(typeof embeddedTalkIndex!=='undefined' && lib.lists.has('Deckloom tour') && pages.length){
+    if(!$('source-pane').hidden)$('edit-source').click();
+    setMode(false);jump(0,false,0);presentationView(true);updatePlayback();
+  }
 }else{
   $('welcome').hidden=false;
   $('book').textContent='Open a folder to present your Markdown chapters.';

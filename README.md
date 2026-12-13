@@ -2,7 +2,7 @@
 
 [Try the interactive demo](https://deckloom.github.io/demo/) · [Open Deckloom](https://deckloom.github.io/Deckloom/)
 
-For offline use, open **index.html**. The Library has two ways through the same tutorial.
+For offline use, open **index.html**. The full tour starts on slide one. To switch tours, press **Esc** and open **Library**.
 
 - **Deckloom tour** starts with plain Markdown and walks through all 66 slides.
 - **Deckloom features** starts with **Reorder chapters** and covers 45 slides.
@@ -11,7 +11,7 @@ For offline use, open **index.html**. The Library has two ways through the same 
 
 ## Follow the tutorial
 
-Choose **Present** to start at the beginning. Press **Space** to advance or reveal a point and **Esc** to leave presentation view. At the end of chapter four, keep going or open **Library** and choose **Present** on Deckloom features. Both routes use the same eleven remaining chapters.
+Press **Space** to advance or reveal a point and **Esc** to leave presentation view. At the end of chapter four, keep going or open **Library** and choose **Present** on Deckloom features. Both routes use the same eleven remaining chapters.
 
 ![Switch from the complete tour to Deckloom features](chapters/media/share.avif)
 
