@@ -4,14 +4,14 @@
 
 For offline use, open **index.html**. The full tour starts on slide one. To switch tours, press **Esc** and open **Library**.
 
-- **Deckloom tour** starts with plain Markdown and walks through all 66 slides.
-- **Deckloom features** starts with **Reorder chapters** and covers 45 slides.
+- **Deckloom tour** starts with plain Markdown and walks through all 71 slides.
+- **Deckloom features** starts with **Reorder chapters** and covers 50 slides.
 
 ![The two tutorials in the Library](preview.jpg)
 
 ## Follow the tutorial
 
-Press **Space** to advance or reveal a point and **Esc** to leave presentation view. At the end of chapter four, keep going or open **Library** and choose **Present** on Deckloom features. Both routes use the same eleven remaining chapters.
+Press **Space** to advance or reveal a point and **Esc** to leave presentation view. At the end of chapter four, keep going or open **Library** and choose **Present** on Deckloom features. Both routes use the same twelve remaining chapters.
 
 ![Switch from the complete tour to Deckloom features](chapters/media/share.avif)
 
@@ -28,3 +28,7 @@ To edit the full tutorial, open **Deckloom.html** and select **chapters**. Save 
 ## Reveal effects
 
 Chapter 12 covers grouped steps, individual transitions and Fit Text. Use the same data-fragment-index on two fragments to reveal them together. Use r-fit-text on a short heading to fit the available space.
+
+## Side by side in Markdown
+
+[Open the columns chapter](chapters/04a-columns.md) to compare talks, pair a picture with a video and reveal one column at a time.
